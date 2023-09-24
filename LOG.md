@@ -15,28 +15,28 @@
 ## Notes
 ### MAIN DISCUSSION POINTS
 * Project ideas
- * Web app
- * Software based
- * GUI?
- * Rylands really nice camera
+    * Web app
+    * Software based
+    * GUI?
+    * Rylands really nice camera
 * Photo editing software
 * Metadata 
 * Object based, video to computer screen software
- * Sorting program 
+    * Sorting program 
 * Extension, modification date, range
 * Sort photos by look using machine learning
 * Open source models to create a basic AI
- * Image recognition 
+    * Image recognition 
 * Open source models and gpt 4 
 * Apples face recognition 
- * Reading the brightness of a photo and sorting based off of that
- * Reading pixel data 
+    * Reading the brightness of a photo and sorting based off of that
+    * Reading pixel data 
 * Hurdles 
- * Camera to computer
+    * Camera to computer
 * Team names
- * Team cranks
- * Nexus 
- * Nerdy nick and code crafters
+    * Team cranks
+    * Nexus 
+    * Nerdy nick and code crafters
 
 ### SMALLER POINTS 
 * Language
