@@ -1,3 +1,3 @@
 ***
-<p style="text-align: center;">[Home](Home)</p>
+<div align="center"><a href="Home">Home</a></div>
 ***
