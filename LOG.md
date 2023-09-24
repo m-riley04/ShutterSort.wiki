@@ -1,3 +1,5 @@
+***
+
 # Meeting 2
 * Date/Time: 24 September 2023, 8:00 PM
 * Location: LEEP2
@@ -15,8 +17,8 @@
 * Review the Project Management Plan and turn it in
 * Closing regards
 
-
 ## Notes
+
 
 ***
 
@@ -69,16 +71,16 @@
 
 ### SMALLER POINTS 
 * Language
-** C++ 
+    * C++ 
 * Github repo
-** Create repo and add everyone to the project 
-** Add team members portfolios to the github repo
+    * Create repo and add everyone to the project 
+    * Add team members portfolios to the github repo
 * Roles
-** Project leader
-** Lead dev
-** Testing 
-** Documenter 
-** Developer
+    * Project leader
+    * Lead dev
+    * Testing 
+    * Documenter 
+    * Developer
 
 ### FINAL THOUGHTS 
 * We like the general idea of a photo sorting software application that uses some sort of photo recognition, reading pixel data and metadata
