@@ -1,3 +1,9 @@
+# Meeting 2
+* Date/Time: 24 September 2023, 8:00 PM
+* Location: LEEP2
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: 
+## Notes
 
 ***
 
@@ -7,7 +13,7 @@
 * Attendees: Riley, Colin, Ryland, Sam, Alex
 * Purpose: We decided on multiple things, including a basic idea for the project, a team name, and evaluated the current roles for each team member.
 ## Notes
-MAIN DISCUSSION POINTS
+### MAIN DISCUSSION POINTS
 * Project ideas
 ** Web app
 ** Software based
@@ -32,7 +38,7 @@ MAIN DISCUSSION POINTS
 ** Nexus 
 ** Nerdy nick and code crafters
 
-SMALLER POINTS 
+### SMALLER POINTS 
 * Language
 ** C++ 
 * Github repo
@@ -45,7 +51,7 @@ SMALLER POINTS
 ** Documenter 
 ** Developer
 
-FINAL THOUGHTS 
+### FINAL THOUGHTS 
 * We like the general idea of a photo sorting software application that uses some sort of photo recognition, reading pixel data and metadata
 * Ryland has a camera that gives us access to information such as pixel reading and metadata
 * Everyone will work on their personal profiles throughout the next week for the github repo
