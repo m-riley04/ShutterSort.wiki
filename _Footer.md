@@ -1,3 +1,3 @@
 ***
-[Home](Home)
+<p style="text-align: center;">[Home](Home)</p>
 ***
