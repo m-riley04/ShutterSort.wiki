@@ -26,6 +26,7 @@
 * Attendees: Riley, Colin, Ryland, Sam, Alex
 * Purpose: We decided on multiple things, including a basic idea for the project, a team name, and evaluated the current roles for each team member.
 ## Agenda
+* Introduction/small talk
 * Get a solid idea for an application
     * Platform
     * Content
@@ -38,6 +39,7 @@
     * Create seperate branches
     * Backups(?)
 * Team name and logo(?)
+* Closing regards
 
 ## Notes
 ### MAIN DISCUSSION POINTS
