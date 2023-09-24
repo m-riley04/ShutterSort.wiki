@@ -2,7 +2,20 @@
 * Date/Time: 24 September 2023, 8:00 PM
 * Location: LEEP2
 * Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
-* Purpose: 
+* Purpose: Decide on a solid project name, and model out the project to understand the scope better
+
+## Agenda
+* Introduction/Small talk
+* Generate a single name/placeholder name for the project
+* Model and ideate
+    * Create list of previously mentioned ideas and discuss new ones
+    * Create list of potential use cases
+    * Create list of potential actors
+    * Create basic Use Case Model on whiteboard
+* Review the Project Management Plan and turn it in
+* Closing regards
+
+
 ## Notes
 
 ***
@@ -12,6 +25,20 @@
 * Location: LEEP2 Atrium
 * Attendees: Riley, Colin, Ryland, Sam, Alex
 * Purpose: We decided on multiple things, including a basic idea for the project, a team name, and evaluated the current roles for each team member.
+## Agenda
+* Get a solid idea for an application
+    * Platform
+    * Content
+    * User base
+    * Name
+    * Other things from project management template
+* Coding practices (naming rules, etc)
+* Reevaluate team roles and responsibilities
+* Set up GitHub repo
+    * Create seperate branches
+    * Backups(?)
+* Team name and logo(?)
+
 ## Notes
 ### MAIN DISCUSSION POINTS
 * Project ideas
