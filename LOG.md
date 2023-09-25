@@ -18,6 +18,44 @@
 * Closing regards
 
 ## Notes
+### MAIN DISCUSSION POINTS
+* Team Name: CRRANkS
+* Project Name: ShutterShort
+* Previous Ideas
+    * Using photo metadata to sort 
+    * Parameters for common value metadata
+    * Implement some sort of machine learning 
+    * GPT 
+    * Photo recognition (Snapchat AI?)
+* New Ideas
+    * Allow camera user to choose how to sort their photos metadata
+        * By date
+        * Brightness / Pixel data
+        * Device / Camera
+        * Average color
+        * Location / GPS
+        * Aperture, F-stop, ISO, focal length, etc. 
+        * Flash
+        * contrast
+        * Auto-sort Unknown Files
+        * Device detection 
+    * Settings page
+        * Auto-run
+        * Auto-sort
+    * Specific folder
+        * User can make a preset of sorting options for the future 
+    * Anchor points 
+        * Live sorting 
+    * Sort by object / scene
+    * RAW, JPEG, and PNG?
+    * Save JSON user data
+    * Agile System 
+    * Broken into Epics
+        * Break down each thing into smaller and smaller things 
+        * At the end of sprint, “fully deployable” system
+EPICS
+* Sorting my metadata
+* Machine learning 
 
 
 ***
