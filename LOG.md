@@ -44,7 +44,7 @@
         * Auto-sort
     * Specific folder
         * User can make a preset of sorting options for the future 
-    * Anchor points 
+    * **Anchor points**
         * Live sorting 
     * Sort by object / scene
     * RAW, JPEG, and PNG?
@@ -53,9 +53,25 @@
     * Broken into Epics
         * Break down each thing into smaller and smaller things 
         * At the end of sprint, “fully deployable” system
-EPICS
+### EPICS
 * Sorting my metadata
-* Machine learning 
+* Machine learning
+### "Anchor Point"-Based System
+* An "anchor point" is a folder/directory that the user defines to be automatically sorted in real time
+    * Essentially acts as a hopper for pictures/files
+    * Users can dump a heap of pictures/files into the folder without having to do anything else afterwards, making the anchor point the main point of contact for the user
+    * Makes the sorting process simple and extremely fast
+* Each anchor point can have it's own sorting parameter defined by the user
+    * Users can edit a set of default parameters to their liking, or create custom search parameters
+        * Custom search parameters can be created in the GUI of the software
+    * Sub-folders are automatically created based upon the parameter chosen and based on if there are pictures that fit the certain criteria
+* The software runs in the background and checks for anchor point updates after a certain time interval
+    * A tray icon can be made to make it easier to re-open the main GUI and modify/add/delete anchor points
+* Anchor points can be managed in a section of the GUI program
+    * Can edit/add/delete anchor points
+        * Deleting an anchor point does not delete the folder, it simply stops the automatic sorting entirely
+    * Can pause specific anchor points
+        * Pauses the live-sorting algorithm for an anchor point until the user un-pauses it
 
 
 ***
