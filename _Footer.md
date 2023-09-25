@@ -1,1 +1,1 @@
-<div align="center"><a href="Home">Home</a> - <a href="Glossary">Glossary</a></div>
+<div align="center"><a href="Home">Home</a> <p> - </p> <a href="Glossary">Glossary</a></div>
