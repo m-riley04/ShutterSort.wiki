@@ -57,7 +57,7 @@
 * Sorting my metadata
 * Machine learning
 ### "Anchor Point"-Based System
-* An "anchor point" is a folder/directory that the user defines to be automatically sorted in real time
+* An "[anchor point](Glossary#Anchor%20Point)" is a folder/directory that the user defines to be automatically sorted in real time
     * Essentially acts as a hopper for pictures/files
     * Users can dump a heap of pictures/files into the folder without having to do anything else afterwards, making the anchor point the main point of contact for the user
     * Makes the sorting process simple and extremely fast
