@@ -5,7 +5,9 @@
 * Purpose: 
 ## Agenda
 * Introduction/small talk
-
+* Extra credit assignment
+* Explore docker containers
+* Look at assigned Requirements Document
 * Closing regards
 ## Notes
 
