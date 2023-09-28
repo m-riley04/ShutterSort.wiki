@@ -1,3 +1,14 @@
+# Meeting 3
+* Date/Time: 1 October 2023, 5:00 PM
+* Location: LEEP2
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: 
+## Agenda
+* Introduction/small talk
+
+* Closing regards
+## Notes
+
 ***
 
 # Meeting 2
