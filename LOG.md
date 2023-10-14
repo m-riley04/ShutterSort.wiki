@@ -44,8 +44,8 @@ issues between mac and windows
 * Closing regards
 ## Notes
 ### WHITEBOARD IMAGES
-![epics-and-features-whiteboard](assets/epics-and-features-whiteboard.DNG)
-![gui-sort-priority-whiteboard](assets/gui-sort-priority-whiteboard.DNG)
+<img src="assets/epics-and-features-whiteboard.DNG" width="256"/>
+<img src="assets/gui-sort-priority-whiteboard.DNG" width="256"/>
 
 ***
 
