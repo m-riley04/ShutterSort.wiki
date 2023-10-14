@@ -1,10 +1,41 @@
+# Meeting 5
+* Date/Time: 17 October 2023, 6:00 PM
+* Location: LEEP2
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: Discuss the first week of programming
+## Agenda
+* Introduction/small talk
+* Ideas/Thoughts about first week of programming
+    * Progress we've made on the assigned features of the program
+    * Issues we've come across
+    * New ideas we've thought of to add to the backlog
+* Closing regards
+## Notes
+
+***
+
+Ideas/Thoughts about first week of programming
+# Meeting 4
+* Date/Time: 8 October 2023, 6:15 PM
+* Location: LEEP2
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: Set up docker and docker container on all machines so we can get to coding
+## Agenda
+* Introduction/small talk
+* Set up docker containers **(Ryland is the man)**
+* Closing regards
+## Notes
+### DOCKER
+Setting up our docker/vagrant environments so we can all code together without having
+issues between mac and windows
+
 ***
 
 # Meeting 3
 * Date/Time: 1 October 2023, 5:00 PM
 * Location: LEEP2
 * Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
-* Purpose: 
+* Purpose: Flesh out the features, use cases, and get an idea of how to organize the work
 ## Agenda
 * Introduction/small talk
 * Extra credit assignment
@@ -12,6 +43,9 @@
 * Look at assigned Requirements Document
 * Closing regards
 ## Notes
+### WHITEBOARD IMAGES
+![epics-and-features-whiteboard](assets/epics-and-features-whiteboard.DNG)
+![gui-sort-priority-whiteboard](assets/gui-sort-priority-whiteboard.DNG)
 
 ***
 
