@@ -45,7 +45,7 @@ issues between mac and windows
 ## Notes
 ### WHITEBOARD IMAGES
 
-![features on whiteboard](main/assets/epics-and-features-whiteboard.jpg)
+![features on whiteboard](/assets/epics-and-features-whiteboard.jpg)
 ![gui sorting priority list on whiteboard](assets/gui-sort-priority-whiteboard.jpg)
 
 <img src="assets/epics-and-features-whiteboard.jpg" width="256"/>
