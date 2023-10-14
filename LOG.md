@@ -45,7 +45,7 @@ issues between mac and windows
 ## Notes
 ### WHITEBOARD IMAGES
 
-![features on whiteboard](https://github.com/m-riley04/ShutterSort/blob/main/assets/epics-and-features-whiteboard.jpg)
+![features on whiteboard](main/assets/epics-and-features-whiteboard.jpg)
 ![gui sorting priority list on whiteboard](assets/gui-sort-priority-whiteboard.jpg)
 
 <img src="assets/epics-and-features-whiteboard.jpg" width="256"/>
