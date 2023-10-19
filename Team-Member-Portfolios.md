@@ -58,7 +58,7 @@
 * Contact Information: 
     * [nmholmes@ku.edu](mailto:nmholmes@ku.edu)
     * +1 (785) 479-1419
-* Related Classes/Courses: EECS 168, EECS 268, EECS 140, EECS 210, EECS 348
+* Related Classes/Courses: EECS 168, EECS 268, EECS 140, EECS 210, EECS 348, EECS 388
 # Colin Treanor
 * Pronouns: He/Him
 * Skills: Python
@@ -89,5 +89,5 @@
 * Contact Information: 
     * [alexdoehring@ku.edu](mailto:alexdoehring@ku.edu)
     * +1 (636) 578-6375
-* Related Classes/Courses: EECS 168, EECS 268, EECS 140, EECS 210, EECS 348
+* Related Classes/Courses: EECS 168, EECS 268, EECS 140, EECS 210, EECS 348, EECS 388
 * Website: https://www.linkedin.com/in/alexdoehring
