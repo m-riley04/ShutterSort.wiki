@@ -46,7 +46,7 @@
 * Related Classes/Courses: EECS 168, EECS 268, EECS 140, EECS 210, EECS 348
 # Nicholas Holmes
 * Pronouns: He/Him
-* Skills: Python, Excel (expertise)
+* Skills: Python, Excel (expertise), C, C++, Qt
 * Availability:
     * Sunday: 4:00PM – 8:00PM
     * Monday: 10:00AM – 1:00PM, 5:00PM – 8:00PM
