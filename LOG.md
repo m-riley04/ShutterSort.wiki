@@ -1,3 +1,72 @@
+# Meeting 9
+* Date/Time: 26 November 2023, 6:00 PM
+* Location: LEEP2
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: What's left to finish 
+## Agenda
+* Introduction/small talk
+* Finish Coding 
+   * Create UI layout (add draggable stack, sorting method widget, other widgets) 
+* Complete testing document 
+* Create user Guide 
+* Closing regards
+## Notes
+
+***
+
+# Meeting 8
+* Date/Time: 19 November 2023, 5:00 PM
+* Location: Discord 
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: Talk about issues we are running into and how we will use Exiv2
+## Agenda
+* Introduction/small talk
+* Issues
+   * The container is not working with Exiv2, so we have to start using Visual Studio instead 
+   * Exiv2 is giving us a lot of information that we don't need 
+   * Some small issues with getting metadata from Sony cameras
+* What to work on over break 
+   * Complete the sorting methods 
+   * Continue working on UI
+* Closing regards
+## Notes
+
+***
+
+# Meeting 7
+* Date/Time: 12 November 2023, 7:00 PM
+* Location: LEEP2
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: Talk about the output of the program and see where we are at with the UI
+## Agenda
+* Introduction/small talk
+* From the past week 
+   * Anchor point is about 75% done
+   * 10-15% of the total UI is done
+* Main points 
+   * The output of the program will be three files. 1 with the sorted photos, 1 with the unsorted photos, and 1 with miscellaneous files
+   * The GUI and Anchor will need their own threads so that they can run simultaneously 
+* Closing regards
+## Notes
+
+***
+
+# Meeting 6
+* Date/Time: 05 November 2023, 7:00 PM
+* Location: LEEP2
+* Attendees: Riley, Colin, Ryland, Sam, Alex, Nicholas
+* Purpose: Review what we all worked on the past week, discuss how to start developing the UI
+## Agenda
+* Introduction/small talk
+* Main Points
+   * Focus on developing the UI so that we can start implementing functionality 
+   * After we have a UI that works, we can connect it to the code we have 
+   * Also need to finish up creating the anchor and sorting class
+* Closing regards
+## Notes
+
+***
+
 # Meeting 5
 * Date/Time: 17 October 2023, 6:00 PM
 * Location: LEEP2
